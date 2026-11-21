@@ -1,35 +1,35 @@
 {
-  "last_saved": "2026-11-21T07:28:38.299713+00:00",
+  "last_saved": "2026-11-21T15:31:31.394622+00:00",
   "sites": {
     "https://ela-classroom.com/": {
-      "detail": "Cannot connect ([Errno 101] Network is unreachable)",
-      "last_alert": "2026-11-21T07:28:38.299713+00:00",
-      "since": "2026-11-21T07:28:38.299713+00:00",
-      "up": false
+      "detail": "OK (HTTP 200)",
+      "last_alert": "2026-11-21T15:31:31.394622+00:00",
+      "since": "2026-11-21T15:31:31.394622+00:00",
+      "up": true
     },
     "https://ela-system.space/": {
-      "detail": "Cannot connect ([Errno 101] Network is unreachable)",
-      "last_alert": "2026-11-21T07:28:38.299713+00:00",
-      "since": "2026-11-21T07:28:38.299713+00:00",
-      "up": false
+      "detail": "OK (HTTP 200)",
+      "last_alert": "2026-11-21T15:31:31.394622+00:00",
+      "since": "2026-11-21T15:31:31.394622+00:00",
+      "up": true
     },
     "https://ela-testing.com/": {
-      "detail": "Cannot connect ([Errno 101] Network is unreachable)",
-      "last_alert": "2026-11-21T07:28:38.299713+00:00",
-      "since": "2026-11-21T07:28:38.299713+00:00",
-      "up": false
+      "detail": "OK (HTTP 200)",
+      "last_alert": "2026-11-21T15:31:31.394622+00:00",
+      "since": "2026-11-21T15:31:31.394622+00:00",
+      "up": true
     },
     "https://expert-hr.online/": {
-      "detail": "Cannot connect ([Errno 101] Network is unreachable)",
-      "last_alert": "2026-11-21T07:28:38.299713+00:00",
-      "since": "2026-11-21T07:28:38.299713+00:00",
-      "up": false
+      "detail": "OK (HTTP 200)",
+      "last_alert": "2026-11-21T15:31:31.394622+00:00",
+      "since": "2026-11-21T15:31:31.394622+00:00",
+      "up": true
     },
     "https://experteducation-fair.online/": {
-      "detail": "No response within 20 seconds",
-      "last_alert": "2026-11-21T07:28:38.299713+00:00",
-      "since": "2026-11-21T07:28:38.299713+00:00",
-      "up": false
+      "detail": "OK (HTTP 200)",
+      "last_alert": "2026-11-21T15:31:31.394622+00:00",
+      "since": "2026-11-21T15:31:31.394622+00:00",
+      "up": true
     }
   }
 }
