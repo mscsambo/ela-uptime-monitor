@@ -1,5 +1,5 @@
 {
-  "last_saved": "2026-12-19T04:52:24.008241+00:00",
+  "last_saved": "2026-12-19T10:24:56.376507+00:00",
   "sites": {
     "https://ela-classroom.com/": {
       "detail": "OK (HTTP 200)",
@@ -8,10 +8,10 @@
       "up": true
     },
     "https://ela-system.space/": {
-      "detail": "Cannot connect ([Errno 101] Network is unreachable)",
-      "last_alert": "2026-12-19T00:00:01.491590+00:00",
-      "since": "2026-12-19T00:00:01.491590+00:00",
-      "up": false
+      "detail": "OK (HTTP 200)",
+      "last_alert": "2026-12-19T10:24:56.376507+00:00",
+      "since": "2026-12-19T10:24:56.376507+00:00",
+      "up": true
     },
     "https://ela-testing.com/": {
       "detail": "OK (HTTP 200)",
