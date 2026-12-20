@@ -1,33 +1,33 @@
 {
-  "last_saved": "2026-12-20T01:11:54.512239+00:00",
+  "last_saved": "2026-12-20T06:21:00.868874+00:00",
   "sites": {
     "https://ela-classroom.com/": {
       "detail": "Cannot connect ([Errno 101] Network is unreachable)",
-      "last_alert": "2026-12-20T01:11:54.512239+00:00",
+      "last_alert": "2026-12-20T06:21:00.868874+00:00",
       "since": "2026-12-19T22:20:45.840521+00:00",
       "up": false
     },
     "https://ela-system.space/": {
       "detail": "Cannot connect ([Errno 101] Network is unreachable)",
-      "last_alert": "2026-12-20T01:11:54.512239+00:00",
+      "last_alert": "2026-12-20T06:21:00.868874+00:00",
       "since": "2026-12-19T22:20:45.840521+00:00",
       "up": false
     },
     "https://ela-testing.com/": {
       "detail": "Cannot connect ([Errno 101] Network is unreachable)",
-      "last_alert": "2026-12-20T01:11:54.512239+00:00",
+      "last_alert": "2026-12-20T06:21:00.868874+00:00",
       "since": "2026-12-19T22:20:45.840521+00:00",
       "up": false
     },
     "https://expert-hr.online/": {
       "detail": "Cannot connect ([Errno 101] Network is unreachable)",
-      "last_alert": "2026-12-20T01:11:54.512239+00:00",
+      "last_alert": "2026-12-20T06:21:00.868874+00:00",
       "since": "2026-12-19T22:20:45.840521+00:00",
       "up": false
     },
     "https://experteducation-fair.online/": {
       "detail": "No response within 20 seconds",
-      "last_alert": "2026-12-20T01:11:54.512239+00:00",
+      "last_alert": "2026-12-20T06:21:00.868874+00:00",
       "since": "2026-12-19T22:20:45.840521+00:00",
       "up": false
     }
